@@ -7,7 +7,7 @@ The Tangerine Moose Chatroom is a Real-time Chat Application that will allow use
 
 ## Bonus features:
 
-Add authentication to the application. This will allow the user to:
+Add authentication to the application. This will allow users to:
 * Reserve their nickname, so other users cannot pick the same username/nickname
 * Add new friends and view their friends' online status
 * Create a private chatroom (limited to one per user during their session) and invite other registered users
