@@ -13,7 +13,7 @@ Add authentication to the application. This will allow users to:
 * Send and receive direct messages to and from other registered users.
 
 ## Milestones
-Week 1:
+**Week 1:**
 - Set up the front-end and back-end of the application
 - Home screen with the login UI (without authentication), and the chatroom UI in the front-end
 - Integrating Socket.IO into the web application. Socket.IO is composed of two parts:
