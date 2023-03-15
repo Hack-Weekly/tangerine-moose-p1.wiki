@@ -11,6 +11,7 @@ Add authentication to the application. This will allow users to:
 * Add new friends and view their friends' online status.
 * Create a private chatroom (limited to one per user during their session) and invite other registered users.
 * Send and receive direct messages to and from other registered users.
+* Admins (users with special privileges) are allow to kick and ban other users. Admins' nickname will also contain [Admin] tag.
 
 ## Milestones
 **Week 1:**
