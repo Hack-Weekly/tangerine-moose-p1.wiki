@@ -16,6 +16,6 @@ Add authentication to the application. This will allow users to:
 Week 1:
 - Set up the front-end and back-end of the application
 - Home screen with the login UI (without authentication), and the chatroom UI in the front-end
-- Integrating Socket.IO into the backend. Socket.IO is composed of two parts:
+- Integrating Socket.IO into the web application. Socket.IO is composed of two parts:
   * A server that integrates with (or mounts on) the Node.JS HTTP Server [socket.io](https://github.com/socketio/socket.io)
   * A client library that loads on the browser side [socket.io-client](https://github.com/socketio/socket.io-client)
