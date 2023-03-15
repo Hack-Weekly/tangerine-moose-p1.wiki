@@ -1,11 +1,11 @@
 The Tangerine Moose Chatroom is a Real-time Chat Application that will allow users to chat with one another.
 
-## Requirements:
+## Requirements
 - Users are allowed to join a chat room after submitting a nickname. Nicknames must be unique in a chatroom.
 - While being in a chatroom, a user may send and receive to and from other users. 
 - Messages must appear in real-time, which means that the client must not need to make API calls at regular intervals to the server. (polling)
 
-## Bonus features:
+## Bonus features
 Add authentication to the application. This will allow users to:
 * Reserve their nickname, so other users cannot pick the same username/nickname.
 * Add new friends and view their friends' online status.
